@@ -1,0 +1,17 @@
+# 智能反诈助手 - 精简优化版依赖列表
+# 安装命令：pip install -r requirements_optimized.txt
+
+# Web 框架
+fastapi>=0.104.0
+
+# ASGI 服务器
+uvicorn[standard]>=0.24.0
+
+# 数据验证
+pydantic>=2.0.0
+
+# HTTP 请求库
+requests>=2.31.0
+
+# 文件上传支持（多模态服务必需）
+python-multipart>=0.0.6
